@@ -1,0 +1,6 @@
+export type { ComparisonOption } from './domain/ComparisonOption'
+export type { ComparisonRequest } from './domain/ComparisonRequest'
+export type { ComparisonResult } from './domain/ComparisonResult'
+export type { ProductLike } from './application/ProductLike'
+export { ComparisonService } from './ComparisonService'
+export { useComparison } from './useComparison'
